@@ -1,9 +1,14 @@
-# Metasploitable2 eth0 & eth1 Full Fix Assigning iPv4 
+
 <p align="center">
   <img  alt="Bold Black Mask Logo Design" src="https://github.com/user-attachments/assets/48635c0f-5419-4e4d-a472-7ac54bccbbf0" width="424" height="424">
 </p>
 
-**Short summary:** Fixed host↔guest host‑only networking between a Kali host (`vboxnet0`) and a Metasploitable2 guest (`eth1`) by either enabling host DHCP or assigning a persistent static IP on the guest. Includes quick commands for snapshotting, DHCP enablement on the host, static guest config, and safe recon commands.
+
+
+# Metasploitable2 — eth0 & eth1 host‑only networking fixes
+
+**Short summary:** Fixed host↔guest host‑only networking between a Kali host (`vboxnet0`) and a Metasploitable2 guest (`eth1`) by either enabling host DHCP or assigning a persistent static IP on the guest. Includes quick commands for snapshotting, enabling DHCP on the host, static guest configuration, and safe recon commands.
+
 
 ---
 
